@@ -31,7 +31,8 @@ package com.week1;
  * 			Memory Allocation - When class is loaded 
  * 			Memory deAllocation - When class is unloaded 
  * 
- * Note - Static memory created only one time and shared with all the objects 
+ * Note - Static memory created only one time and shared with all the objects.
+ * 			if u want to use any common property so use static keyword
  */
 
 

@@ -61,4 +61,50 @@ class Demo {
 **Note:** Static variables are created only once per
 loaded class and shared among all its objects.
 
+## 2. Data Types
+
+A data type specifies the type of data that a
+variable can store.
+
+### 2.1 Primitive Data Types
+
+Java has 8 primitive data types.
+
+| Data Type | Size | Example |
+|-----------|------|---------|
+| byte | 1 byte | 10 |
+| short | 2 bytes | 1000 |
+| int | 4 bytes | 10000 |
+| long | 8 bytes | 100000L |
+| float | 4 bytes | 10.5f |
+| double | 8 bytes | 10.55 |
+| char | 2 bytes | 'A' |
+| boolean | JVM-dependent | true |
+
+```java
+int age = 21;
+float price = 10.5f;
+char grade = 'A';
+boolean isActive = true;
+```
+
+### 2.2 Non-Primitive Data Types
+
+Non-primitive data types store references to objects.
+
+Examples:
+- String
+- Array
+- Class
+- Interface
+
+```java
+String name = "Harsh";
+int[] numbers = {10, 20, 30};
+```
+
+**Note:** Primitive variables store values directly,
+while non-primitive variables store references to objects.
+
 ---
+
